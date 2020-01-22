@@ -1,4 +1,4 @@
-# IAM + EC2
+# Section 3: IAM + EC2
 ## IAM Basics
 * Global
 * Users, groups, and roles
@@ -18,7 +18,7 @@
 * Outbound traffic is allowed by default
 * Diagrams: Page 33, 35
 
-# ELB, ASG, EBS
+# Section 4: ELB, ASG, EBS
 ## ELB
 * ALB vs NLB - Supported protocols 
 * ALB vs NLB - Visibility of client IP
@@ -39,7 +39,7 @@
 * Snapshots
 * Diagram: Page 85
 
-# Route 53, RDS, ElastiCache, VPC
+# Section 5: Route 53, RDS, ElastiCache, VPC
 ## Route 53
 * DNS: A, AAAA, CNAME, Alias records
 * Diagram: Page 94
