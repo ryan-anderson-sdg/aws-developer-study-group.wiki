@@ -3,6 +3,7 @@
 * Global
 * Users, groups, and roles
 * Policies
+* Diagrams: Page 23
 
 ## EC2
 * Elastic / Private / Public IPs
