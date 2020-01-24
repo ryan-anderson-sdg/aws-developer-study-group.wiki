@@ -3,6 +3,7 @@
 * Global
 * Users, groups, and roles
 * Policies
+* DynamoDB-specific - Allowing access only to certain columns: [https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_examples_dynamodb_columns.html](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_examples_dynamodb_columns.html)
 * Diagrams: Page 23
 
 ## EC2
