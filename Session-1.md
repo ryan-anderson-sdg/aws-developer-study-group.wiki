@@ -73,9 +73,12 @@
 * Versioning 
 * Multipart uploads
 * Encryption mechanisms
+** [Server-side encryption](https://docs.aws.amazon.com/AmazonS3/latest/dev/serv-side-encryption.html)
+** [Client-side encryption](https://docs.aws.amazon.com/AmazonS3/latest/dev/UsingClientSideEncryption.html)
 * Security
 * Static website hosting
-* Consistency model - Eventual consistency
+* Consistency model
+** [S3 data consistency model](https://docs.aws.amazon.com/AmazonS3/latest/dev/Introduction.html#ConsistencyModel)
 * CORS
 * Performance
 * Diagrams: Pages 123, 124, 125, 126
@@ -94,7 +97,11 @@
 * Deployment models
 * Extensions (.ebextensions/*.config)
 * Lifecycle policy & S3-based source bundle zips
+** [Managing application versions](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/applications-versions.html)
+** [Version lifecycle](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/applications-lifecycle.html)
 * Web vs worker environment (cron.yaml)
 * Docker mode - Need a Dockerrun.aws.json file at the root of your zip
+** [Single-container Docker mode](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/single-container-docker-configuration.html)
+** [Multi-container Docker mode](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/create_deploy_docker_v2config.html)
 * Diagrams: Page 162, 164-169, 176
 
