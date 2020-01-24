@@ -8,6 +8,7 @@
 ## EC2
 * Elastic / Private / Public IPs
 * User data
+* Instance metadata - http://169.254.169.254/latest/meta-data
 * Instance launch types (On demand, reserved, etc) & use cases
 * Custom AMIs
 * SSH - Private key permissions
